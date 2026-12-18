@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "packages": [
+    {
+      "name": "audiorouter-native",
+      "version": "0.1.0",
+      "path": "ext/audiorouter-native",
+      "module": "audiorouter-native"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[package]
+name = "audiorouter-native"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[workspace]
+
+[dependencies]
+nsh-core = "0.10.0"
+
+[target.'cfg(target_os = "macos")'.build-dependencies]
+cc = "1"
+
+[package.metadata.nsh.macos.infoPlist]
+NSAudioCaptureUsageDescription = "AudioRouter 需要系统音频捕获权限，以将不同应用的音频分别路由到您选择的输出设备。"
